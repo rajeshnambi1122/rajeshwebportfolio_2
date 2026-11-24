@@ -440,6 +440,32 @@ a {
   line-height: 1.6;
 }
 
+.timeline-group {
+  margin-top: 1rem;
+}
+
+.timeline-subheading {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-bullets {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.timeline-bullets li {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
 /* Stats Section (Spotify & GitHub) */
 .stats-section {
   display: flex;
@@ -476,6 +502,240 @@ a {
 .song-title {
   color: var(--text-primary);
   font-weight: 500;
+}
+
+/* ── Letterboxd Widget ─────────────────────────── */
+.letterboxd-card {
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.letterboxd-card:hover {
+  border-color: rgba(64, 188, 244, 0.35);
+}
+
+.letterboxd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.letterboxd-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.letterboxd-dots {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.letterboxd-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.letterboxd-header-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.letterboxd-profile-link {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.letterboxd-profile-link:hover {
+  color: #00e054;
+}
+
+.letterboxd-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.letterboxd-featured {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.letterboxd-poster-link {
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.letterboxd-poster-link:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+.letterboxd-poster-img {
+  width: 68px;
+  height: 102px;
+  object-fit: cover;
+  display: block;
+}
+
+.letterboxd-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.letterboxd-film-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.letterboxd-film-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+}
+
+.letterboxd-film-title:hover {
+  color: #00e054;
+}
+
+.letterboxd-film-year {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.letterboxd-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.letterboxd-stars {
+  color: #00e054;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+.letterboxd-rating-num {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.letterboxd-review {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin-top: 0.15rem;
+}
+
+.letterboxd-date {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  opacity: 0.9;
+}
+
+.letterboxd-date strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.letterboxd-rewatch-tag {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.letterboxd-recent-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border-color);
+  flex-wrap: wrap;
+}
+
+.letterboxd-strip-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.letterboxd-strip-posters {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.letterboxd-mini-poster {
+  position: relative;
+  width: 36px;
+  height: 54px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.letterboxd-mini-poster:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+.letterboxd-mini-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.letterboxd-mini-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  color: #888;
+  font-size: 0.75rem;
+}
+
+.letterboxd-mini-stars {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.75);
+  color: #00e054;
+  font-size: 0.5rem;
+  text-align: center;
+  padding: 1px 0;
+}
+
+/* Skeleton */
+.letterboxd-poster-skeleton {
+  width: 68px;
+  height: 102px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--card-border) 25%, var(--accent-color) 50%, var(--card-border) 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.5s infinite;
 }
 
 .github-graph {
@@ -718,12 +978,12 @@ a {
 .bookshelf-cabinet {
   position: relative;
   background: linear-gradient(180deg, rgba(22, 16, 11, 0.96) 0%, rgba(35, 25, 17, 0.98) 100%);
-  border-radius: 10px 10px 0 0;
+  border-radius: 12px 12px 10px 10px;
   padding: 1.75rem 1.5rem 0;
   box-shadow:
-  inset 0 14px 32px rgba(0, 0, 0, 0.75),
-  0 4px 20px rgba(0, 0, 0, 0.25);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+    inset 0 14px 32px rgba(0, 0, 0, 0.75),
+    0 4px 20px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   overflow: hidden;
 }
 
@@ -732,16 +992,29 @@ a {
   align-items: flex-end;
   justify-content: space-between;
   gap: 0.75rem;
-  min-height: 245px;
-  padding: 0.5rem 0.25rem 0;
+  min-height: 235px;
+  padding: 0.5rem 0.25rem 0.5rem;
   overflow-x: auto;
+  overflow-y: hidden;
   scroll-behavior: smooth;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
 }
 
 .bookshelf-row::-webkit-scrollbar {
-  display: none;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.bookshelf-row::-webkit-scrollbar-thumb,
+.bookshelf-row::-webkit-scrollbar-track,
+.bookshelf-row::-webkit-scrollbar-button,
+.bookshelf-row::-webkit-scrollbar-corner {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 /* Individual Book Front Cover Card */
@@ -749,7 +1022,9 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  flex-shrink: 0;
+  flex: 1 1 0;
+  max-width: 116px;
+  min-width: 78px;
   cursor: pointer;
   user-select: none;
   outline: none;
@@ -767,8 +1042,9 @@ a {
 /* 3D Book Object Container */
 .book-3d-wrapper {
   position: relative;
-  width: 112px;
-  height: 168px;
+  width: 100%;
+  max-width: 112px;
+  aspect-ratio: 112 / 168;
   border-radius: 3px 6px 6px 3px;
   overflow: hidden;
   background-color: #1a1a1a;
@@ -852,7 +1128,8 @@ a {
   align-items: center;
   text-align: center;
   margin-top: 0.6rem;
-  width: 112px;
+  width: 100%;
+  max-width: 112px;
   gap: 2px;
 }
 
@@ -879,13 +1156,13 @@ a {
 
 /* Wood Shelf Plank */
 .shelf-plank {
-  height: 22px;
+  height: 24px;
   margin: 0 -1.5rem;
-  background: linear-gradient(180deg, #8c5830 0%, #5e371a 55%, #3b210e 100%);
+  background: linear-gradient(180deg, #945d35 0%, #633b1c 45%, #3d200e 100%);
   position: relative;
-  border-radius: 0 0 8px 8px;
-  box-shadow: 0 10px 28px -2px rgba(0, 0, 0, 0.65);
-  border-top: 1.5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 10px 28px -2px rgba(0, 0, 0, 0.7);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.35);
 }
 
 .shelf-wood-highlight {
@@ -894,7 +1171,7 @@ a {
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent 0%, rgba(255, 225, 190, 0.35) 50%, transparent 100%);
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 225, 190, 0.45) 50%, transparent 100%);
 }
 
 .shelf-plank-edge {
@@ -903,7 +1180,8 @@ a {
   left: 0;
   right: 0;
   height: 4px;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 0 0 10px 10px;
 }
 
 /* ── Interactive Book Details Drawer ─────────────────────── */
@@ -1005,4 +1283,157 @@ a {
   color: var(--text-secondary);
   text-align: center;
   padding: 0.5rem;
+}
+
+/* ── LeetCode Stats Widget ───────────────────────────── */
+.leetcode-section {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border-color);
+}
+
+.leetcode-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.leetcode-profile-link {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  transition: color 0.15s ease;
+}
+
+.leetcode-profile-link:hover {
+  color: #FFA116;
+}
+
+.leetcode-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.leetcode-card:hover {
+  border-color: rgba(255, 161, 22, 0.45);
+  background: var(--accent-color);
+  transform: translateY(-1px);
+}
+
+.leetcode-card.leetcode-skeleton {
+  min-height: 80px;
+  justify-content: center;
+}
+
+.leetcode-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.leetcode-solved-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.leetcode-solved-number {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.leetcode-solved-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.leetcode-rank-badge {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+.leetcode-progress-bar {
+  display: flex;
+  height: 6px;
+  width: 100%;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  gap: 2px;
+}
+
+.leetcode-bar-easy {
+  background: #00b8a3;
+  border-radius: 999px;
+  min-width: 4px;
+}
+
+.leetcode-bar-medium {
+  background: #ffc01e;
+  border-radius: 999px;
+  min-width: 4px;
+}
+
+.leetcode-bar-hard {
+  background: #ff375f;
+  border-radius: 999px;
+  min-width: 4px;
+}
+
+.leetcode-diff-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.leetcode-diff-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.diff-name {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.diff-easy .diff-name {
+  color: #00b8a3;
+}
+
+.diff-medium .diff-name {
+  color: #ffc01e;
+}
+
+.diff-hard .diff-name {
+  color: #ff375f;
+}
+
+.diff-count {
+  font-size: 0.8rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--text-primary);
+}
+
+.diff-count small {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  margin-left: 2px;
 }

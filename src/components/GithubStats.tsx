@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { GitHubCalendar } from "react-github-calendar";
-
+import LeetCodeStats from "@/components/LeetCodeStats";
 
 interface PR {
   id: number;
@@ -87,6 +87,9 @@ export default function GithubStats() {
           </div>
         )}
       </div>
+
+      {/* LeetCode Profile & Statistics */}
+      <LeetCodeStats />
     </div>
   );
 }

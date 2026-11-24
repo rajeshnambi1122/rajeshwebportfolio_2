@@ -1,5 +1,6 @@
 import BookShelf from "@/components/BookShelf";
 import SpotifyStats from "@/components/SpotifyStats";
+import LetterboxdStats from "@/components/LetterboxdStats";
 
 export default function About() {
   return (
@@ -71,6 +72,9 @@ export default function About() {
           </div>
         </div>
         <SpotifyStats />
+        <div style={{ marginTop: '2rem' }}>
+          <LetterboxdStats />
+        </div>
         <BookShelf />
 
       </section>

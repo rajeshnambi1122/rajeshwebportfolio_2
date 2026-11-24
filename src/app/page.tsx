@@ -115,32 +115,33 @@ export default function Home() {
               </div>
               <div className="project-content">
                 <div className="project-title-row">
-                  <h3>Sandy's Market</h3>
+                  <h3>Sandy&apos;s Market</h3>
                 </div>
-                <p>Developed a production-ready web platform for a US-based gas station & food store. Built with React + TypeScript + Tailwind (frontend), Node.js/Express + MongoDB (backend) and integrated mobile admin app in React Native. Features include live gas pricing updates, real-time order management with push notifications, secure JWT auth, and automated email confirmations. Deployed on cloud with monitoring and analytics implemented.</p>
+                <p>Developed a full-stack e-commerce web platform and engineered from scratch (0 to 1) a native mobile application published live on the Google Play Store for a US-based gas station &amp; food store. Built with React + TypeScript + Tailwind (web), React Native (Play Store app), and Node.js/Express + MongoDB (backend). Features real-time order management with push notifications, live gas pricing updates, secure JWT auth, and automated email confirmations.</p>
                 <div className="tech-stack">
                   <span className="tech-icon" title="React"><img src="https://cdn.simpleicons.org/react" alt="React" width="14" height="14" /></span>
+                  <span className="tech-icon" title="React Native"><img src="https://cdn.simpleicons.org/react" alt="React Native" width="14" height="14" /></span>
+                  <span className="tech-icon" title="Google Play"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play" width="14" height="14" /></span>
                   <span className="tech-icon" title="Tailwind CSS"><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind" width="14" height="14" /></span>
                   <span className="tech-icon" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Express"><img src="https://cdn.simpleicons.org/express/white" alt="express" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Mongo DB"><img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Node.js"><img src="https://cdn.simpleicons.org/railway/white" alt="Node.js" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Node.js"><img src="https://cdn.simpleicons.org/stripe" alt="Node.js" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Node.js"><img src="https://cdn.simpleicons.org/googleanalytics" alt="Node.js" width="14" height="14" /></span>
-
+                  <span className="tech-icon" title="Express"><img src="https://cdn.simpleicons.org/express/white" alt="Express" width="14" height="14" className="dark-invert" /></span>
+                  <span className="tech-icon" title="MongoDB"><img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" width="14" height="14" /></span>
+                  <span className="tech-icon" title="Railway"><img src="https://cdn.simpleicons.org/railway/white" alt="Railway" width="14" height="14" className="dark-invert" /></span>
+                  <span className="tech-icon" title="Stripe"><img src="https://cdn.simpleicons.org/stripe" alt="Stripe" width="14" height="14" /></span>
+                  <span className="tech-icon" title="Google Analytics"><img src="https://cdn.simpleicons.org/googleanalytics" alt="Google Analytics" width="14" height="14" /></span>
                 </div>
               </div>
             </div>
 
             <div className="project-card">
               <div className="project-image sandys-design-bg" style={{ position: 'relative', overflow: 'hidden' }}>
-                <img src="/Safari.png" alt="Sandy's Market" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                <img src="/Safari.png" alt="Safari Packaging" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
               </div>
               <div className="project-content">
                 <div className="project-title-row">
                   <h3>Safari Packaging</h3>
                 </div>
-                <p>An beautiful website for a Packaging business in US.</p>
+                <p>Designed and launched a modern digital storefront and product catalog for a US-based B2B import business that imports food packaging products into the United States and wholesales directly to restaurants.</p>
                 <div className="tech-stack">
                   <span className="tech-icon" title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/white" alt="Next.js" width="14" height="14" className="dark-invert" /></span>
                   <span className="tech-icon" title="React"><img src="https://cdn.simpleicons.org/react" alt="React" width="14" height="14" /></span>
@@ -170,6 +171,41 @@ export default function Home() {
                 <p className="timeline-desc">
                   This is my first company
                 </p>
+              </div>
+            </div>
+            <div className="timeline-item">
+              <div className="timeline-dot active"></div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <div className="timeline-title">
+                    <strong>Software Engineer &amp; Business Operations Lead</strong> <span className="timeline-company">GBS P &amp; S LLC</span>
+                  </div>
+                  <div className="timeline-date">Jan 2025 — Present </div>
+                </div>
+                <div className="timeline-location">US-based Company · Remote, Full-Time</div>
+                <div className="timeline-desc">
+                  <p style={{ marginBottom: "1rem" }}>
+                    Spearheaded digital transformation, software engineering, and daily business operations across a US-based multi-vertical portfolio (GBS P &amp; S LLC) encompassing retail, gas stations, food packaging import &amp; wholesale, e-commerce, and short-term rentals. Bridged the gap between technical product engineering and financial administration to drive revenue growth and operational efficiency.
+                  </p>
+
+                  <div className="timeline-group">
+                    <h4 className="timeline-subheading">Software Engineering &amp; Digital Marketing</h4>
+                    <ul className="timeline-bullets">
+                      <li>Engineered from scratch (0 to 1) and published the official mobile application live on the Google Play Store, alongside a full-stack e-commerce web platform for Sandy&apos;s Market.</li>
+                      <li>Developed and launched the digital storefront for Safari Packaging, an import business bringing food packaging products into the US and wholesaling to restaurants.</li>
+                      <li>Managed end-to-end digital marketing campaigns, including designing promotional assets, running targeted Meta Ads, and analyzing conversion metrics via Google Analytics to optimize customer acquisition.</li>
+                    </ul>
+                  </div>
+
+                  <div className="timeline-group">
+                    <h4 className="timeline-subheading">Business &amp; Financial Operations</h4>
+                    <ul className="timeline-bullets">
+                      <li>Executed financial administration by regularly reconciling ACH statements and revenue payouts across multiple gas station locations.</li>
+                      <li>Modernized administrative workflows by implementing a secure, cloud-based invoice archival and management system using Google Drive.</li>
+                      <li>Managed end-to-end hospitality operations for a portfolio of Airbnb properties, optimizing dynamic pricing strategies, maintaining listing visibility, and handling guest communications and extensions to maximize occupancy rates.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
