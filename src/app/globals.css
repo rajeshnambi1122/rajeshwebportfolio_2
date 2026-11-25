@@ -1287,19 +1287,18 @@ a {
 
 /* ── LeetCode Stats Widget ───────────────────────────── */
 .leetcode-section {
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
-  border-top: 1px dashed var(--border-color);
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .leetcode-header-left {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .leetcode-profile-link {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   color: var(--text-secondary);
   text-decoration: none;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -1307,133 +1306,344 @@ a {
 }
 
 .leetcode-profile-link:hover {
-  color: #FFA116;
+  color: var(--text-primary);
 }
 
 .leetcode-card {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
   gap: 0.85rem;
-  padding: 0.95rem 1.1rem;
-  border-radius: 8px;
+  flex-wrap: wrap;
+  padding: 0.65rem 0.85rem;
+  border-radius: 6px;
   border: 1px solid var(--border-color);
   background: var(--card-bg);
   text-decoration: none;
   color: var(--text-primary);
-  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+  transition: border-color 0.15s ease, background 0.15s ease;
 }
 
 .leetcode-card:hover {
-  border-color: rgba(255, 161, 22, 0.45);
+  border-color: var(--text-secondary);
   background: var(--accent-color);
-  transform: translateY(-1px);
 }
 
-.leetcode-card.leetcode-skeleton {
-  min-height: 80px;
+.leetcode-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.leetcode-ring {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.leetcode-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  padding-top: 2px;
 }
 
-.leetcode-top-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-}
-
-.leetcode-solved-stat {
-  display: flex;
-  align-items: baseline;
-  gap: 0.45rem;
-}
-
-.leetcode-solved-number {
-  font-size: 1.35rem;
+.leetcode-ring-num {
+  font-size: 0.95rem;
   font-weight: 700;
   color: var(--text-primary);
   line-height: 1;
 }
 
-.leetcode-solved-label {
-  font-size: 0.78rem;
+.leetcode-ring-label {
+  font-size: 0.56rem;
   color: var(--text-secondary);
+  margin-top: 2px;
 }
 
-.leetcode-rank-badge {
+.leetcode-diffs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.72rem;
   color: var(--text-secondary);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  background: rgba(255, 255, 255, 0.04);
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
-  border: 1px solid var(--border-color);
 }
 
-.leetcode-progress-bar {
-  display: flex;
+.lc-diff {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.lc-name {
+  min-width: 2.2rem;
+}
+
+.lc-val strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.lc-dot {
+  width: 6px;
   height: 6px;
-  width: 100%;
-  border-radius: 999px;
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.08);
-  gap: 2px;
+  border-radius: 50%;
+  display: inline-block;
+  opacity: 0.85;
 }
 
-.leetcode-bar-easy {
+.lc-dot.easy {
   background: #00b8a3;
-  border-radius: 999px;
-  min-width: 4px;
 }
 
-.leetcode-bar-medium {
+.lc-dot.medium {
   background: #ffc01e;
-  border-radius: 999px;
-  min-width: 4px;
 }
 
-.leetcode-bar-hard {
+.lc-dot.hard {
   background: #ff375f;
-  border-radius: 999px;
-  min-width: 4px;
 }
 
-.leetcode-diff-row {
+.leetcode-rank {
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  white-space: nowrap;
+  align-self: flex-start;
+  padding-top: 0.15rem;
+}
+
+/* ── Certificates Carousel ───────────────────────────── */
+.cert-section {
+  margin-bottom: 3.5rem;
+}
+
+.cert-header {
   display: flex;
-  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
 }
 
-.leetcode-diff-col {
+.cert-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.cert-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cert-nav-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.cert-nav-btn:hover {
+  border-color: var(--text-secondary);
+  color: var(--text-primary);
+  background: var(--accent-color);
+}
+
+.cert-track {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  padding-bottom: 0.25rem;
+}
+
+.cert-track::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.cert-card {
+  flex: 0 0 calc(50% - 0.5rem);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+@media (max-width: 600px) {
+  .cert-card {
+    flex: 0 0 85%;
+  }
+}
+
+.cert-card:hover {
+  border-color: var(--text-secondary);
+  transform: translateY(-2px);
+}
+
+.cert-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  background: #111;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cert-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cert-meta {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
+  padding: 0.7rem 0.85rem;
 }
 
-.diff-name {
-  font-size: 0.7rem;
+.cert-title {
+  font-size: 0.82rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.diff-easy .diff-name {
-  color: #00b8a3;
-}
-
-.diff-medium .diff-name {
-  color: #ffc01e;
-}
-
-.diff-hard .diff-name {
-  color: #ff375f;
-}
-
-.diff-count {
-  font-size: 0.8rem;
+.cert-issuer {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.cert-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+.cert-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--border-color);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cert-dot.active {
+  background: var(--text-primary);
+  transform: scale(1.2);
+}
+
+.cert-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.cert-modal {
+  width: 100%;
+  max-width: 780px;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.cert-modal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cert-modal-title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
-.diff-count small {
-  font-size: 0.7rem;
+.cert-modal-sub {
+  font-size: 0.75rem;
   color: var(--text-secondary);
-  margin-left: 2px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.cert-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cert-modal-link,
+.cert-modal-close {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.cert-modal-link:hover,
+.cert-modal-close:hover {
+  border-color: var(--text-secondary);
+  color: var(--text-primary);
+}
+
+.cert-modal-img-wrap {
+  padding: 1rem;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: center;
+}
+
+.cert-modal-img-wrap img {
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 4px;
 }

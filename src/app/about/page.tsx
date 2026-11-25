@@ -1,4 +1,5 @@
 import BookShelf from "@/components/BookShelf";
+import CertificatesCarousel from "@/components/CertificatesCarousel";
 import SpotifyStats from "@/components/SpotifyStats";
 import LetterboxdStats from "@/components/LetterboxdStats";
 
@@ -46,6 +47,8 @@ export default function About() {
             </div>
           </div>
         </div>
+
+        <CertificatesCarousel />
 
         <div style={{ marginBottom: '4rem' }}>
           <h3 style={{ fontSize: '1.25rem', fontWeight: 600, marginBottom: '1rem', color: 'var(--text-primary)' }}>Learning Resources</h3>

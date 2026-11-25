@@ -61,12 +61,16 @@ export default function LetterboxdStats() {
     return (
       <div className="letterboxd-card letterboxd-skeleton">
         <div className="letterboxd-header">
-          <div className="letterboxd-dots">
-            <span style={{ backgroundColor: "#FF8000" }} />
-            <span style={{ backgroundColor: "#00E054" }} />
-            <span style={{ backgroundColor: "#40BCF4" }} />
+          <div className="letterboxd-title-group">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="https://a.ltrbxd.com/logos/letterboxd-decal-dots-pos-rgb.svg"
+              alt="Letterboxd"
+              height="14"
+              style={{ width: "auto", height: "14px", display: "block" }}
+            />
+            <span className="letterboxd-header-title">Letterboxd</span>
           </div>
-          <span className="letterboxd-header-title">Letterboxd</span>
         </div>
         <div className="letterboxd-body">
           <div className="letterboxd-poster-skeleton" />
@@ -89,12 +93,13 @@ export default function LetterboxdStats() {
     <div className="letterboxd-card">
       <div className="letterboxd-header">
         <div className="letterboxd-title-group">
-          {/* Letterboxd three-circle logo */}
-          <div className="letterboxd-dots" aria-hidden="true">
-            <span style={{ backgroundColor: "#FF8000" }} />
-            <span style={{ backgroundColor: "#00E054" }} />
-            <span style={{ backgroundColor: "#40BCF4" }} />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="https://a.ltrbxd.com/logos/letterboxd-decal-dots-pos-rgb.svg"
+            alt="Letterboxd"
+            height="18"
+            style={{ width: "auto", height: "18px", display: "block" }}
+          />
           <span className="letterboxd-header-title">Recently Watched</span>
         </div>
         <a
