@@ -475,33 +475,120 @@ a {
   margin-top: -1rem;
 }
 
-.spotify-status {
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+/* ── Spotify Widget ─────────────────────────────── */
+.spotify-card {
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  transition: border-color 0.2s ease;
 }
 
-.spotify-status svg {
+.spotify-card:hover {
+  border-color: rgba(29, 185, 84, 0.35);
+}
+
+.spotify-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.spotify-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.spotify-title-group svg {
   flex-shrink: 0;
 }
 
-.song-image {
-  display: flex;
-  margin-bottom: 0.25rem;
+.spotify-header-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
 }
 
-.spotify-text {
+.spotify-profile-link {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.spotify-profile-link:hover {
+  color: #1db954;
+}
+
+.spotify-featured {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.25rem;
-  margin-bottom: 0.25rem;
+  gap: 1rem;
 }
 
-.song-title {
+.spotify-cover-link {
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.spotify-cover-link:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+.spotify-cover-img {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  display: block;
+}
+
+.spotify-cover-skeleton {
+  width: 68px;
+  height: 68px;
+  border-radius: 6px;
+  background: var(--card-border);
+  flex-shrink: 0;
+}
+
+.spotify-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.spotify-track-title {
+  font-size: 0.95rem;
+  font-weight: 600;
   color: var(--text-primary);
-  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.spotify-track-title:hover {
+  color: #1db954;
+}
+
+.spotify-track-artist {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.spotify-track-album {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.spotify-empty {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
 }
 
 /* ── Letterboxd Widget ─────────────────────────── */
@@ -1398,7 +1485,7 @@ a {
 }
 
 .lc-dot.easy {
-  background: #00b8a3;
+  background: #39d353;
 }
 
 .lc-dot.medium {

@@ -87,14 +87,15 @@ export default function Home() {
               <img src="https://cdn.simpleicons.org/apachekafka/white" alt="Apache Kafka" className="tech-icon-img dark-invert" />
               <img src="https://cdn.simpleicons.org/figma" alt="Figma" className="tech-icon-img" />
 
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" className="tech-icon-img dark-invert" />
+              <img src="https://img.icons8.com/color/48/amazon-web-services.png" alt="AWS" className="tech-icon-img" />
               <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure" className="tech-icon-img" />
 
               <img src="https://cdn.simpleicons.org/postman" alt="Postman" className="tech-icon-img" />
               <img src="https://cdn.simpleicons.org/nginx" alt="NGINX" className="tech-icon-img" />
+              <img src="https://cdn.simpleicons.org/socketdotio/white" alt="Socket.io" className="tech-icon-img dark-invert" />
               <img src="https://cdn.simpleicons.org/cursor/white" alt="Cursor" className="tech-icon-img dark-invert" />
               <img src="https://cdn.simpleicons.org/claude" alt="Claude" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/socketdotio/white" alt="Socket.io" className="tech-icon-img dark-invert" />
+              <img src="https://antigravity.google/assets/image/antigravity-logo.png" alt="Antigravity" title="Antigravity" className="tech-icon-img" />
             </div>
           </section>
 
@@ -121,7 +122,7 @@ export default function Home() {
                 <div className="tech-stack">
                   <span className="tech-icon" title="React"><img src="https://cdn.simpleicons.org/react" alt="React" width="14" height="14" /></span>
                   <span className="tech-icon" title="React Native"><img src="https://cdn.simpleicons.org/react" alt="React Native" width="14" height="14" /></span>
-                  <span className="tech-icon" title="Google Play"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play" width="14" height="14" /></span>
+                  <span className="tech-icon" title="Google Play"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_Play_2022_icon.svg" alt="Google Play" width="14" height="14" /></span>
                   <span className="tech-icon" title="Tailwind CSS"><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind" width="14" height="14" /></span>
                   <span className="tech-icon" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" width="14" height="14" /></span>
                   <span className="tech-icon" title="Express"><img src="https://cdn.simpleicons.org/express/white" alt="Express" width="14" height="14" className="dark-invert" /></span>

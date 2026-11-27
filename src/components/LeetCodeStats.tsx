@@ -54,7 +54,7 @@ export default function LeetCodeStats() {
   const arcLength = circumference * 0.75; // 270deg open-bottom LeetCode ring
 
   const activeSegments = [
-    { key: "easy", count: data.easySolved, color: "#00b8a3" },
+    { key: "easy", count: data.easySolved, color: "#39d353" },
     { key: "medium", count: data.mediumSolved, color: "#ffc01e" },
     { key: "hard", count: data.hardSolved, color: "#ff375f" },
   ].filter((s) => s.count > 0);
