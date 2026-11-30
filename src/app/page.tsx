@@ -50,9 +50,9 @@ export default function Home() {
           </div>
 
           <p className="bio">
-            I turn coffee ☕ and late nights into full-stack web apps. I obsess over the 2px that nobody notices but everybody feels and I&apos;m convinced that good UX is just empathy compiled into code. Currently shipping things with{" "}
-            <a href="#">TypeScript</a>, <a href="#">React</a>, <a href="#">Next.js</a>, and <a href="#">Node.js</a>{" "}
-            and yes, I do read the docs.
+            I take products end-to-end from developing full-stack web platforms and Play Store mobile apps with{" "}
+            <a href="#">TypeScript</a>, <a href="#">React</a>, <a href="#">Next.js</a>, and <a href="#">Node.js</a>,
+            to publishing, running growth campaigns, and managing day-to-day business operations across retail, wholesale, and hospitality.
           </p>
 
           <div className="social-links" style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
