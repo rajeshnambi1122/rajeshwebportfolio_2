@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GitHubCalendar } from "react-github-calendar";
 import LeetCodeStats from "@/components/LeetCodeStats";
 
@@ -29,6 +29,7 @@ export default function GithubStats() {
   const [prs, setPrs] = useState<PR[]>([]);
   const [prsLoading, setPrsLoading] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
+  const graphRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setIsMounted(true);
@@ -39,13 +40,41 @@ export default function GithubStats() {
       .catch(() => setPrsLoading(false));
   }, []);
 
+  useEffect(() => {
+    if (!isMounted || !graphRef.current) return;
+    const container = graphRef.current;
+
+    const scrollRight = (): boolean => {
+      let scrolled = false;
+      const targets: HTMLElement[] = [container];
+      const inner = container.querySelector<HTMLElement>(".react-activity-calendar__scroll-container");
+      if (inner) targets.push(inner);
+
+      for (const el of targets) {
+        if (el.scrollWidth > el.clientWidth) {
+          el.scrollLeft = el.scrollWidth;
+          scrolled = true;
+        }
+      }
+      return scrolled;
+    };
+
+    if (scrollRight()) return;
+
+    const observer = new MutationObserver(() => {
+      if (scrollRight()) observer.disconnect();
+    });
+    observer.observe(container, { childList: true, subtree: true });
+
+    return () => observer.disconnect();
+  }, [isMounted]);
 
   if (!isMounted) return <div className="stats-section" style={{ minHeight: "200px" }}></div>;
 
   return (
     <div className="stats-section">
 
-      <div className="github-graph">
+      <div className="github-graph" ref={graphRef}>
         <GitHubCalendar username="rajeshnambi1122" colorScheme="dark" blockSize={11} blockMargin={2} fontSize={12} />
       </div>
 

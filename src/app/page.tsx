@@ -179,7 +179,7 @@ export default function Home() {
                 </div>
                 <div className="timeline-location">Chennai, Full-Time</div>
                 <p className="timeline-desc">
-                  This is my first company
+                  Faaaaaaaaaa!!!!!
                 </p>
               </div>
             </div>
