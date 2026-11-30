@@ -14,7 +14,16 @@ export default function Home() {
       <main className="main-content">
         <section className="hero-section">
           <div className="profile-header">
-            <div className="profile-img-placeholder"></div>
+            <div className="profile-img-placeholder">
+              <Image
+                src="/pfp.jpg"
+                alt="Rajesh Nambi"
+                width={64}
+                height={64}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                priority
+              />
+            </div>
             <div className="profile-info">
               <h1>Rajesh Nambi</h1>
               <div className="typing-roles">

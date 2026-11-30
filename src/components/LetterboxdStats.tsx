@@ -59,20 +59,11 @@ export default function LetterboxdStats() {
 
   if (loading) {
     return (
-      <div className="letterboxd-card letterboxd-skeleton">
-        <div className="letterboxd-header">
-          <div className="letterboxd-title-group">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="https://a.ltrbxd.com/logos/letterboxd-decal-dots-pos-rgb.svg"
-              alt="Letterboxd"
-              height="14"
-              style={{ width: "auto", height: "14px", display: "block" }}
-            />
-            <span className="letterboxd-header-title">Letterboxd</span>
-          </div>
+      <div className="letterboxd-section">
+        <div className="oss-header">
+          <span className="oss-title">Letterboxd</span>
         </div>
-        <div className="letterboxd-body">
+        <div className="letterboxd-card oss-skeleton">
           <div className="letterboxd-poster-skeleton" />
           <div className="letterboxd-info-skeleton">
             <div className="skeleton-text-short" style={{ width: "120px" }} />
@@ -90,17 +81,17 @@ export default function LetterboxdStats() {
   const { latest, recent, profileUrl } = data;
 
   return (
-    <div className="letterboxd-card">
-      <div className="letterboxd-header">
+    <div className="letterboxd-section">
+      <div className="oss-header" style={{ justifyContent: "space-between" }}>
         <div className="letterboxd-title-group">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="https://a.ltrbxd.com/logos/letterboxd-decal-dots-pos-rgb.svg"
             alt="Letterboxd"
-            height="18"
-            style={{ width: "auto", height: "18px", display: "block" }}
+            height="14"
+            style={{ width: "auto", height: "14px", display: "block" }}
           />
-          <span className="letterboxd-header-title">Recently Watched</span>
+          <span className="oss-title">Letterboxd</span>
         </div>
         <a
           href={profileUrl}
@@ -109,105 +100,89 @@ export default function LetterboxdStats() {
           className="letterboxd-profile-link"
           aria-label="View Letterboxd Profile"
         >
-          rajesh_nambi ↗
+          {data.username} ↗
         </a>
       </div>
 
-      <div className="letterboxd-body">
-        {/* Main Latest Movie (Ordered by Watched on date) */}
-        <div className="letterboxd-featured">
-          {latest.posterUrl && (
+      {/* Latest Watched */}
+      <a
+        href={latest.link}
+        target="_blank"
+        rel="noreferrer"
+        className="letterboxd-card"
+      >
+        {latest.posterUrl && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={latest.posterUrl}
+            alt={`${latest.title} poster`}
+            className="letterboxd-poster-img"
+            draggable={false}
+          />
+        )}
+
+        <div className="letterboxd-details">
+          <div className="letterboxd-film-head">
+            <span className="letterboxd-film-title">{latest.title}</span>
+            {latest.year && (
+              <span className="letterboxd-film-year">{latest.year}</span>
+            )}
+          </div>
+
+          <div className="letterboxd-meta-row">
+            {latest.stars && (
+              <span className="letterboxd-stars">{latest.stars}</span>
+            )}
+            <span className="letterboxd-date">
+              {formatWatchedDate(latest.watchedDate)}
+            </span>
+            {latest.isRewatch && (
+              <span className="letterboxd-rewatch">rewatch</span>
+            )}
+          </div>
+
+          {latest.review && (
+            <p className="letterboxd-review">{latest.review}</p>
+          )}
+        </div>
+      </a>
+
+      {/* Previous watches */}
+      {recent.length > 1 && (
+        <div className="letterboxd-recent-list">
+          {recent.slice(1, 5).map((film) => (
             <a
-              href={latest.link}
+              key={film.id}
+              href={film.link}
               target="_blank"
               rel="noreferrer"
-              className="letterboxd-poster-link"
+              className="letterboxd-recent-item"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={latest.posterUrl}
-                alt={`${latest.title} poster`}
-                className="letterboxd-poster-img"
-                draggable={false}
-              />
+              {film.posterUrl ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={film.posterUrl}
+                  alt={film.title}
+                  className="letterboxd-mini-img"
+                  draggable={false}
+                />
+              ) : (
+                <span className="letterboxd-mini-placeholder">{film.title[0]}</span>
+              )}
+              <span className="letterboxd-recent-title">
+                {film.title}
+                {film.year && <span className="letterboxd-recent-year"> {film.year}</span>}
+              </span>
+              {film.stars && (
+                <span className="letterboxd-recent-stars">{film.stars}</span>
+              )}
+              <span className="letterboxd-recent-date">
+                {formatWatchedDate(film.watchedDate)}
+              </span>
             </a>
-          )}
-
-          <div className="letterboxd-details">
-            <div className="letterboxd-film-head">
-              <a
-                href={latest.link}
-                target="_blank"
-                rel="noreferrer"
-                className="letterboxd-film-title"
-              >
-                {latest.title}
-              </a>
-              {latest.year && (
-                <span className="letterboxd-film-year">({latest.year})</span>
-              )}
-              {latest.isRewatch && (
-                <span className="letterboxd-rewatch-tag" title="Rewatched">
-                  🔄
-                </span>
-              )}
-            </div>
-
-            {latest.stars && (
-              <div className="letterboxd-rating">
-                <span className="letterboxd-stars">{latest.stars}</span>
-                {latest.rating && (
-                  <span className="letterboxd-rating-num">{latest.rating}/5</span>
-                )}
-              </div>
-            )}
-
-            <div className="letterboxd-date">
-              Watched on <strong>{formatWatchedDate(latest.watchedDate)}</strong>
-            </div>
-
-            {latest.review && (
-              <p className="letterboxd-review">
-                &ldquo;{latest.review}&rdquo;
-              </p>
-            )}
-          </div>
+          ))}
         </div>
-
-        {/* Small row of other recent watches ordered by watched date */}
-        {recent.length > 1 && (
-          <div className="letterboxd-recent-strip">
-            <span className="letterboxd-strip-label">Previous watches:</span>
-            <div className="letterboxd-strip-posters">
-              {recent.slice(1, 6).map((film) => (
-                <a
-                  key={film.id}
-                  href={film.link}
-                  target="_blank"
-                  rel="noreferrer"
-                  title={`${film.title} (${film.year}) • Watched on ${formatWatchedDate(film.watchedDate)}${film.stars ? " • " + film.stars : ""}`}
-                  className="letterboxd-mini-poster"
-                >
-                  {film.posterUrl ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={film.posterUrl}
-                      alt={film.title}
-                      className="letterboxd-mini-img"
-                      draggable={false}
-                    />
-                  ) : (
-                    <span className="letterboxd-mini-placeholder">{film.title[0]}</span>
-                  )}
-                  {film.stars && (
-                    <span className="letterboxd-mini-stars">{film.stars}</span>
-                  )}
-                </a>
-              ))}
-            </div>
-          </div>
-        )}
-      </div>
+      )}
     </div>
   );
 }
