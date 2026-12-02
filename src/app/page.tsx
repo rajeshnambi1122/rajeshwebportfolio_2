@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Image from "next/image";
 import GithubStats from "@/components/GithubStats";
 import StatsSkeleton from "@/components/StatsSkeleton";
+import TechStack from "@/components/TechStack";
 import Link from "next/link";
 
 export default function Home() {
@@ -76,37 +77,7 @@ export default function Home() {
 
 
           {/* Tech Stack Section */}
-          <section className="tech-stack-section">
-            <h2 className="section-title">TECH STACK</h2>
-            <div className="tech-grid">
-              <img src="https://cdn.simpleicons.org/typescript" alt="TypeScript" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" className="tech-icon-img" />
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/python" alt="Python" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/express/white" alt="Express" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/react" alt="React" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/nextdotjs/white" alt="Next.js" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/mysql" alt="MySQL" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/git" alt="Git" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/docker" alt="Docker" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/apachekafka/white" alt="Apache Kafka" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/figma" alt="Figma" className="tech-icon-img" />
-
-              <img src="https://img.icons8.com/color/48/amazon-web-services.png" alt="AWS" className="tech-icon-img" />
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure" className="tech-icon-img" />
-
-              <img src="https://cdn.simpleicons.org/postman" alt="Postman" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/nginx" alt="NGINX" className="tech-icon-img" />
-              <img src="https://cdn.simpleicons.org/socketdotio/white" alt="Socket.io" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/cursor/white" alt="Cursor" className="tech-icon-img dark-invert" />
-              <img src="https://cdn.simpleicons.org/claude" alt="Claude" className="tech-icon-img" />
-              <img src="https://antigravity.google/assets/image/antigravity-logo.png" alt="Antigravity" title="Antigravity" className="tech-icon-img" />
-            </div>
-          </section>
+          <TechStack />
 
           <Suspense fallback={<StatsSkeleton />}>
             <GithubStats />

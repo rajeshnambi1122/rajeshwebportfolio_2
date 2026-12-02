@@ -249,6 +249,55 @@ a {
   transform: scale(1.1);
 }
 
+.tech-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tech-tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(calc(-50% - 8px));
+  clip-path: inset(0 100% 0 0);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  font-size: 0.7rem;
+  font-weight: 500;
+  padding: 0.22rem 0.5rem;
+  border-radius: 5px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 20;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition:
+    opacity 0.22s ease,
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    clip-path 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tech-item:hover .tech-tooltip,
+.tech-item:focus-visible .tech-tooltip,
+.tech-item.is-active .tech-tooltip {
+  opacity: 1;
+  transform: translateX(-50%);
+  clip-path: inset(0 0 0 0);
+}
+
+.tech-item.is-active .tech-icon-img {
+  transform: scale(1.12);
+}
+
 .github-graph {
   width: 100%;
   overflow-x: auto;
