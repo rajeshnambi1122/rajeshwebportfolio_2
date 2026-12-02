@@ -127,7 +127,12 @@ export default function Home() {
                 <div className="project-title-row">
                   <h3>Sandy&apos;s Market</h3>
                 </div>
-                <p>Developed a full-stack e-commerce web platform and engineered from scratch (0 to 1) a native mobile application published live on the Google Play Store for a US-based gas station &amp; food store. Built with React + TypeScript + Tailwind (web), React Native (Play Store app), and Node.js/Express + MongoDB (backend). Features real-time order management with push notifications, live gas pricing updates, secure JWT auth, and automated email confirmations.</p>
+                <p>
+                  Full-stack e-commerce web platform and android mobile app for a US-based gas station, convenience store &amp; food restaurant featuring live Canary fuel tank monitoring, automated daily sales emails, and real-time order management.{" "}
+                  <a href="#gbs-experience" className="project-read-more">
+                    Read more ↓
+                  </a>
+                </p>
                 <div className="tech-stack">
                   <span className="tech-icon" title="React"><img src="https://cdn.simpleicons.org/react" alt="React" width="14" height="14" /></span>
                   <span className="tech-icon" title="React Native"><img src="https://cdn.simpleicons.org/react" alt="React Native" width="14" height="14" /></span>
@@ -183,7 +188,7 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <div className="timeline-item">
+            <div className="timeline-item" id="gbs-experience">
               <div className="timeline-dot active"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
@@ -195,13 +200,13 @@ export default function Home() {
                 <div className="timeline-location">US-based Company · Remote, Full-Time</div>
                 <div className="timeline-desc">
                   <p style={{ marginBottom: "1rem" }}>
-                    Spearheaded digital transformation, software engineering, and daily business operations across a US-based multi-vertical portfolio (GBS P &amp; S LLC) encompassing retail, gas stations, food packaging import &amp; wholesale, e-commerce, and short-term rentals. Bridged the gap between technical product engineering and financial administration to drive revenue growth and operational efficiency.
+                    Led software engineering, digital initiatives, and daily business operations across GBS P &amp; S LLC&apos;s US-based businesses, covering retail, gas stations, food packaging import &amp; wholesale, e-commerce, and short-term rentals. Connected hands-on product development with financial administration to grow revenue and streamline day-to-day operations.
                   </p>
 
                   <div className="timeline-group">
                     <h4 className="timeline-subheading">Software Engineering &amp; Digital Marketing</h4>
                     <ul className="timeline-bullets">
-                      <li>Engineered from scratch (0 to 1) and published the official mobile application live on the Google Play Store, alongside a full-stack e-commerce web platform for Sandy&apos;s Market.</li>
+                      <li>Engineered from scratch (0 to 1) and published the official mobile application live on the Google Play Store alongside a full-stack e-commerce web platform for Sandy&apos;s Market (gas station, convenience store &amp; restaurant) integrating the Canary fuel tank API with cron jobs for live fuel tank monitoring and low-tank owner alerts/push notifications, automated daily fuel sales email summaries, and fuel delivery quote price retrieval via Microsoft Graph API.</li>
                       <li>Developed and launched the digital storefront for Safari Packaging, an import business bringing food packaging products into the US and wholesaling to restaurants.</li>
                       <li>Managed end-to-end digital marketing campaigns, including designing promotional assets, running targeted Meta Ads, and analyzing conversion metrics via Google Analytics to optimize customer acquisition.</li>
                     </ul>
