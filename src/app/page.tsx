@@ -51,9 +51,9 @@ export default function Home() {
           </div>
 
           <p className="bio">
-            I take products end-to-end from developing full-stack web platforms and Play Store mobile apps with{" "}
+            I take products end-to-end from developing full-stack web platforms and mobile apps with{" "}
             <a href="#">TypeScript</a>, <a href="#">React</a>, <a href="#">Next.js</a>, and <a href="#">Node.js</a>,
-            to publishing, running growth campaigns, and managing day-to-day business operations across retail, wholesale, and hospitality.
+            to publishing, running growth campaigns, and managing business operations.
           </p>
 
           <div className="social-links" style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
