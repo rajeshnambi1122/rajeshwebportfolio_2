@@ -19,12 +19,14 @@ export const metadata: Metadata = {
 };
 
 import Header from "@/components/Header";
+import ScrollHaptics from "@/components/ScrollHaptics";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
         <Header />
+        <ScrollHaptics />
         {children}
       </body>
     </html>
