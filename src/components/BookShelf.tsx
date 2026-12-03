@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useRef } from "react";
 
 interface BookData {
   id: string;
@@ -38,20 +40,81 @@ const BOOKS: BookData[] = [
     author: "Colleen Hoover",
     coverImage: "/books/covers/verity.jpg",
   },
+  {
+    id: "almanack-naval",
+    title: "The Almanack of Naval Ravikant",
+    author: "Eric Jorgenson",
+    coverImage: "/books/covers/almanack-naval.jpg",
+  },
+  {
+    id: "mans-search-for-meaning",
+    title: "Man's Search for Meaning",
+    author: "Viktor E. Frankl",
+    coverImage: "/books/covers/mans-search-for-meaning.jpg",
+  },
+  {
+    id: "the-alchemist",
+    title: "The Alchemist",
+    author: "Paulo Coelho",
+    coverImage: "/books/covers/the-alchemist.jpg",
+  },
+  {
+    id: "the-compound-effect",
+    title: "The Compound Effect",
+    author: "Darren Hardy",
+    coverImage: "/books/covers/the-compound-effect.jpg",
+  },
+  {
+    id: "the-miracle-morning",
+    title: "The Miracle Morning",
+    author: "Hal Elrod",
+    coverImage: "/books/covers/the-miracle-morning.jpg",
+  },
+  {
+    id: "essentialism",
+    title: "Essentialism",
+    author: "Greg McKeown",
+    coverImage: "/books/covers/essentialism.jpg",
+  },
 ];
 
 export default function BookShelf() {
+  const rowRef = useRef<HTMLDivElement>(null);
+
+  const scrollShelf = (direction: -1 | 1) => {
+    if (!rowRef.current) return;
+    rowRef.current.scrollBy({ left: direction * 260, behavior: "smooth" });
+  };
+
   return (
     <div className="bookshelf-container">
-      <div className="bookshelf-header">
+      <div className="bookshelf-header" style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <div className="bookshelf-title-group">
           <h3 className="bookshelf-title">Books I&apos;ve Read</h3>
+        </div>
+        <div className="cert-controls">
+          <button
+            type="button"
+            className="cert-nav-btn"
+            onClick={() => scrollShelf(-1)}
+            aria-label="Scroll bookshelf left"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            className="cert-nav-btn"
+            onClick={() => scrollShelf(1)}
+            aria-label="Scroll bookshelf right"
+          >
+            ›
+          </button>
         </div>
       </div>
 
       {/* Realistic Wooden Shelf Showcase */}
       <div className="bookshelf-cabinet">
-        <div className="bookshelf-row covers-row">
+        <div ref={rowRef} className="bookshelf-row covers-row">
           {BOOKS.map((book) => (
             <div
               key={book.id}

@@ -177,9 +177,10 @@ export default function Home() {
                   <div className="timeline-group">
                     <h4 className="timeline-subheading">Software Engineering &amp; Digital Marketing</h4>
                     <ul className="timeline-bullets">
-                      <li>Engineered from scratch (0 to 1) and published the official mobile application live on the Google Play Store alongside a full-stack e-commerce web platform for Sandy&apos;s Market (gas station, convenience store &amp; restaurant) integrating the Canary fuel tank API with cron jobs for live fuel tank monitoring and low-tank owner alerts/push notifications, automated daily fuel sales email summaries, and fuel delivery quote price retrieval via Microsoft Graph API.</li>
+                      <li>Engineered from scratch (0 to 1) the full-stack React e-commerce web platform, Node.js/Express backend deployed on Railway, and React Native mobile app published live on the Google Play Store for Sandy&apos;s Market (gas station, convenience store &amp; restaurant).</li>
+                      <li>Built automated business operations tools for Sandy&apos;s Market, integrating the Canary fuel tank API with scheduled cron jobs for live gallon monitoring and low-tank owner alarms/push notifications, daily calculated fuel sales email reports, and live fuel delivery quote price retrieval via Microsoft Graph API.</li>
                       <li>Developed and launched the digital storefront for Safari Packaging, an import business bringing food packaging products into the US and wholesaling to restaurants.</li>
-                      <li>Managed end-to-end digital marketing campaigns, including designing promotional assets, running targeted Meta Ads, and analyzing conversion metrics via Google Analytics to optimize customer acquisition.</li>
+                      <li>Managed end-to-end digital marketing campaigns, including designing promotional assets, running targeted Meta Ads using Meta Ads Manager, and analyzing conversion metrics via Google Analytics to optimize customer acquisition.</li>
                     </ul>
                   </div>
 
@@ -187,7 +188,7 @@ export default function Home() {
                     <h4 className="timeline-subheading">Business &amp; Financial Operations</h4>
                     <ul className="timeline-bullets">
                       <li>Executed financial administration by regularly reconciling ACH statements and revenue payouts across multiple gas station locations.</li>
-                      <li>Modernized administrative workflows by implementing a secure, cloud-based invoice archival and management system using Google Drive.</li>
+                      <li>Streamlined invoice archival by setting up an automated Epson scanning and OCR pipeline where store employees scan physical invoices into searchable documents saved directly to OneDrive.</li>
                       <li>Managed end-to-end hospitality operations for a portfolio of Airbnb properties, optimizing dynamic pricing strategies, maintaining listing visibility, and handling guest communications and extensions to maximize occupancy rates.</li>
                     </ul>
                   </div>
