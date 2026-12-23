@@ -142,7 +142,6 @@ export default function Home() {
         {/* Experience Section */}
         <section className="experience-section">
           <h2 className="section-title">Experience</h2>
-
           <div className="timeline">
             <div className="timeline-item">
               <div className="timeline-dot active"></div>
@@ -154,9 +153,6 @@ export default function Home() {
                   <div className="timeline-date">Aug 2024 — Dec 2024</div>
                 </div>
                 <div className="timeline-location">Chennai, Full-Time</div>
-                <p className="timeline-desc">
-                  Faaaaaaaaaa!!!!!
-                </p>
               </div>
             </div>
             <div className="timeline-item" id="gbs-experience">
@@ -168,7 +164,7 @@ export default function Home() {
                   </div>
                   <div className="timeline-date">Jan 2025 — Present </div>
                 </div>
-                <div className="timeline-location">US-based Company · Remote, Full-Time</div>
+                <div className="timeline-location">US-based Company · Remote</div>
                 <div className="timeline-desc">
                   <p style={{ marginBottom: "1rem" }}>
                     Led software engineering, digital initiatives, and daily business operations across GBS P &amp; S LLC&apos;s US-based businesses, covering retail, gas stations, food packaging import &amp; wholesale, e-commerce, and short-term rentals. Connected hands-on product development with financial administration to grow revenue and streamline day-to-day operations.
